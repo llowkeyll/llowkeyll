@@ -1,14 +1,15 @@
-<!-- GitHub Profile README -->
-
 <div align="center">
-  <h1>Hi, I'm llowkeyll 👋</h1>
-  <p><b>Software Developer & Full Stack Website Developer</b></p>
-  
-  <!-- Badges -->
-  <p>
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?logo=github" />
-    <img src="https://img.shields.io/badge/Status-Open%20to%20collab-blue" />
-    <img src="https://img.shields.io/badge/Focus-Web%20Dev%20|%20Game%20Dev-purple" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=Hi,%20I'm%20llowkeyll%20👋&fontSize=50&animation=fadeIn&fontAlignY=35" width="100%" />
+
+  <h2>Software Developer & Full-Stack Web Developer</h2>
+
+  <p align="center">
+    <img src="https://img.shields.io/badge/Status-Open%20to%20collab-0052CC?style=for-the-badge" alt="Status" />
+    <img src="https://img.shields.io/badge/Focus-Web%20Dev%20|%20Game%20Dev-6B46C1?style=for-the-badge" alt="Focus" />
+  </p>
+
+  <p align="center">
+    Building practical, polished, and scalable solutions—from modern web apps to immersive game server scripts.
   </p>
 </div>
 
@@ -16,65 +17,85 @@
 
 ## 🚀 About Me
 
-I’m a developer who thrives on building **practical, polished, and scalable solutions** — from full-stack web apps to automation tools and game server scripts.  
-I love bridging creativity with engineering, whether it’s crafting clean user experiences, designing backend systems that just work, or scripting immersive roleplay mechanics for gaming communities.  
+I love bridging creativity with engineering, whether it’s crafting clean user experiences, designing backend systems that just work, or scripting roleplay mechanics for gaming communities. If it involves **problem-solving, community impact, or clever engineering**, you’ll find me working on it. I’m always curious, always tinkering, and always looking for new challenges that push me out of my comfort zone.
 
-🔹 **Focus Areas**:  
-- Full-stack web development with modern frameworks  
-- Game development tooling (FiveM scripting, Lua systems)  
-- Discord bots and workflow automation  
-- Custom utilities like Chrome extensions & CI/CD pipelines  
+### 🔹 Focus Areas
+* **Full-Stack Web Development:** Building seamless applications with modern frameworks.
+* **Game Development Tooling:** FiveM scripting and complex Lua systems.
+* **Automation & Bots:** Discord bots, workflow automation, and CI/CD pipelines.
+* **Custom Utilities:** Crafting tailored tools like Chrome extensions and desktop apps.
 
-🔹 **Core Philosophy**:  
-- **Clean code** is maintainable code  
-- **Performance and scalability** matter more than quick hacks  
-- **User experience** should always feel effortless  
-- **Learning by building** beats theory alone  
-
-I’m always curious, always tinkering, and always looking for new challenges that push me out of my comfort zone. If it involves **problem-solving, community impact, or clever engineering**, you’ll find me working on it.
+> **💡 Core Philosophy:** Clean code is maintainable code. Performance and scalability matter more than quick hacks. User experience should always feel effortless. Learning by building beats theory alone.
 
 ---
 
 ## 🛠 Tech Stack
-<div align="center">
-  
-**Languages & Frameworks**  
-![JavaScript](https://img.shields.io/badge/JavaScript-000?logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-000?logo=typescript)
-![Node.js](https://img.shields.io/badge/Node.js-000?logo=node.js)
-![React](https://img.shields.io/badge/React-000?logo=react)
-![Lua](https://img.shields.io/badge/Lua-000?logo=lua)
-![SQL](https://img.shields.io/badge/SQL-000?logo=postgresql)
-![HTML](https://img.shields.io/badge/HTML-000?logo=html)
-![CSS](https://img.shields.io/badge/CSS-000?logo=css)
 
-**Tools & Platforms**  
-![Docker](https://img.shields.io/badge/Docker-000?logo=docker)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-000?logo=githubactions)
-![Discord.js](https://img.shields.io/badge/Discord.js-000?logo=discord)
+<div align="center">
+
+### **Languages**
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+
+### **Frameworks & Libraries**
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+<img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=white" />
+
+### **Tools & Platforms**
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 
 </div>
 
 ---
 
 ## 📂 Featured Projects
-- [**Desk Assitant**](https://github.com/llowkeyll/desk-assistant) — voice activated desktop assistant with automated system discovery (Tauri, Rust, TypeScript)  
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| 🎙️ [**Desk Assistant**](https://github.com/llowkeyll/desk-assistant) | A voice-activated desktop assistant featuring automated system discovery and execution. | `Tauri`, `Rust`, `TypeScript` |
+| 🚧 **More Coming Soon** | I am always working on new and exciting tools. Check back later! | `...` |
 
 ---
 
 ## 📊 GitHub Stats
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=llowkeyll&show_icons=true&theme=radical" height="180" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=llowkeyll&theme=radical" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=llowkeyll&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=llowkeyll&theme=tokyonight&hide_border=true" height="180" alt="GitHub Streak" />
 </div>
 
 ---
 
 ## 🤝 Connect with Me
+
 <div align="center">
-  <a href="https://twitter.com/llowkeyll"><img src="https://img.shields.io/badge/Twitter-000?logo=twitter" /></a>
-  <a href="https://github.com/llowkeyll"><img src="https://img.shields.io/badge/GitHub-000?logo=github" /></a>
+  <a href="https://twitter.com/llowkeyll">
+    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
+  </a>
+  <a href="https://github.com/llowkeyll">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </div>
 
+<br />
+
+<div align="center">
+  
 ### 🐍 A fun little game to finish off
-![snake gif](https://github.com/technologyhell/technologyhell/blob/output/github-snake-dark.svg)
+  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/technologyhell/technologyhell/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/technologyhell/technologyhell/output/github-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/technologyhell/technologyhell/output/github-snake-dark.svg">
+</picture>
+
+</div>
