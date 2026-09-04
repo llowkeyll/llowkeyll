@@ -69,7 +69,6 @@ I love bridging creativity with engineering, whether it’s crafting clean user 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=llowkeyll&show_icons=true&theme=radical" height="180" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=llowkeyll&theme=radical" height="180" />
 </div>
 
