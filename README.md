@@ -5,7 +5,7 @@
 
   <p align="center">
     <img src="https://img.shields.io/badge/Status-Open%20to%20collab-0052CC?style=for-the-badge" alt="Status" />
-    <img src="https://img.shields.io/badge/Focus-Web%20Dev%20|%20Game%20Dev-6B46C1?style=for-the-badge" alt="Focus" />
+    <img src="https://img.shields.io/badge/Focus-Web%20Dev%20%7C%20Software%20Developer-6B46C1?style=for-the-badge" alt="Focus" />
   </p>
 
   <p align="center">
