@@ -1,92 +1,39 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=Hi,%20I'm%20llowkeyll%20👋&fontSize=50&animation=fadeIn&fontAlignY=35" width="100%" />
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img width="100%" alt="George · Full-stack software developer · London, United Kingdom" src="profile/cards/header-light.svg"></picture>
+</p>
 
-  <h2>Software Developer & Full-Stack Web Developer</h2>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img width="100%" alt="About · Build an animated profile with Node.js and SVG — 16 Dec 2026. Switch focus to software development — 13 Nov 2026. Simplify the profile and remove old stats — 04 Sep 2026. Start this profile README — 16 Sep 2025" src="profile/cards/about-light.svg"></picture>
+</p>
 
-  <p align="center">
-    <img src="https://img.shields.io/badge/Status-Open%20to%20collab-0052CC?style=for-the-badge" alt="Status" />
-    <img src="https://img.shields.io/badge/Focus-Web%20Dev%20%7C%20Software%20Developer-6B46C1?style=for-the-badge" alt="Focus" />
-  </p>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img width="100%" alt="Stack · JavaScript, TypeScript, Lua, Rust, HTML5, CSS, SQL, Node.js, React, Tauri, Discord.js, Docker, Git, GitHub, Actions, FiveM" src="profile/cards/stack-light.svg"></picture>
+</p>
 
-  <p align="center">
-    Building practical, polished, and scalable solutions—from modern web apps to immersive game server scripts.
-  </p>
-</div>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img width="49%" alt="Sample data Commits 864, PRs 73, Issues 26, Stars 142, Repos 19" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img width="49%" alt="Sample data Languages · TypeScript 37%, JavaScript 25%, Rust 18%, Lua 12%, CSS 6%, HTML 2%" src="profile/cards/languages-light.svg"></picture>
+</p>
 
----
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Sample data Contributions 1383 17 Dec – 16 Dec, Current streak 8 9 Dec – 16 Dec, Longest streak 30 15 Jun – 14 Jul" src="profile/cards/streak-light.svg"></picture>
+</p>
 
-## 🚀 About Me
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img width="100%" alt="Featured projects" src="profile/cards/projects-light.svg"></picture>
+</p>
 
-I love bridging creativity with engineering, whether it’s crafting clean user experiences, designing backend systems that just work, or scripting roleplay mechanics for gaming communities. If it involves **problem-solving, community impact, or clever engineering**, you’ll find me working on it. I’m always curious, always tinkering, and always looking for new challenges that push me out of my comfort zone.
+<p align="center">
+<a href="https://github.com/llowkeyll/llowkeyll"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img width="49%" alt="llowkeyll · Turn GitHub activity into animated pixel cards with light and dark themes. · JavaScript · Node.js · SVG · Actions" src="profile/cards/project-1-light.svg"></picture></a> <a href="https://github.com/llowkeyll?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img width="49%" alt="Project 02 · Coming soon. Browse my public repositories on GitHub. · GitHub · All repos" src="profile/cards/project-2-light.svg"></picture></a>
+</p>
 
-### 🔹 Focus Areas
-* **Full-Stack Web Development:** Building seamless applications with modern frameworks.
-* **Game Development Tooling:** FiveM scripting and complex Lua systems.
-* **Automation & Bots:** Discord bots, workflow automation, and CI/CD pipelines.
-* **Custom Utilities:** Crafting tailored tools like Chrome extensions and desktop apps.
+<p align="center">
+<a href="https://github.com/llowkeyll?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img width="49%" alt="Project 03 · Coming soon. Browse my public repositories on GitHub. · GitHub · All repos" src="profile/cards/project-3-light.svg"></picture></a> <a href="https://github.com/llowkeyll?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img width="49%" alt="Project 04 · Coming soon. Browse my public repositories on GitHub. · GitHub · All repos" src="profile/cards/project-4-light.svg"></picture></a>
+</p>
 
-> **💡 Core Philosophy:** Clean code is maintainable code. Performance and scalability matter more than quick hacks. User experience should always feel effortless. Learning by building beats theory alone.
+<p align="center">
+<a href="https://instagram.com/llowkeylll"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg"><img width="23%" alt="Instagram" src="profile/cards/link-instagram-light.svg"></picture></a> <a href="https://github.com/llowkeyll"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg"><img width="23%" alt="GitHub" src="profile/cards/link-github-light.svg"></picture></a> <a href="https://www.linkedin.com/in/georgeneacsu/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg"><img width="23%" alt="LinkedIn" src="profile/cards/link-linkedin-light.svg"></picture></a> <a href="mailto:george@llowkeyll.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-email-light.svg"><img width="23%" alt="Email" src="profile/cards/link-email-light.svg"></picture></a>
+</p>
 
----
-
-## 🛠 Tech Stack
-
-<div align="center">
-
-### **Languages**
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
-
-### **Frameworks & Libraries**
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-<img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=white" />
-
-### **Tools & Platforms**
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-
-</div>
-
----
-
-## 📂 Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| 🎙️ [**Desk Assistant**](https://github.com/llowkeyll/desk-assistant) | A voice-activated desktop assistant featuring automated system discovery and execution. | `Tauri`, `Rust`, `TypeScript` |
-| 🚧 **More Coming Soon** | I am always working on new and exciting tools. Check back later! | `...` |
-
----
-
-## 🤝 Connect with Me
-
-<div align="center">
-  <a href="https://twitter.com/llowkeyll">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
-  <a href="https://github.com/llowkeyll">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  
-### 🐍 A fun little game to finish off
-  
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/technologyhell/technologyhell/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/technologyhell/technologyhell/output/github-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/technologyhell/technologyhell/output/github-snake-dark.svg">
-</picture>
-
-</div>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img width="100%" alt="git push origin main — Everything up-to-date" src="profile/cards/footer-light.svg"></picture>
+</p>

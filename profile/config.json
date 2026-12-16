@@ -1,0 +1,74 @@
+{
+  "username": "llowkeyll",
+  "name": "George",
+  "role": "Full-stack software developer",
+  "location": "London, United Kingdom",
+  "photo": "HWoWNdZXsAAnnQK.jpg",
+  "crop": {
+    "left": 173,
+    "top": 208,
+    "width": 720,
+    "height": 720
+  },
+  "emptyAbove": 245,
+  "about": [
+    ["Build an animated profile with Node.js and SVG", "16 Dec 2026"],
+    ["Switch focus to software development", "13 Nov 2026"],
+    ["Simplify the profile and remove old stats", "04 Sep 2026"],
+    ["Start this profile README", "16 Sep 2025"]
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "Lua",
+    "Rust",
+    "HTML5",
+    "CSS",
+    "SQL",
+    "Node.js",
+    "React",
+    "Tauri",
+    "Discord.js",
+    "Docker",
+    "Git",
+    "GitHub",
+    "Actions",
+    "FiveM"
+  ],
+  "projects": [
+    {
+      "name": "llowkeyll",
+      "url": "https://github.com/llowkeyll/llowkeyll",
+      "description": "Turn GitHub activity into animated pixel cards with light and dark themes.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "SVG", "Actions"]
+    },
+    {
+      "name": "Project 02",
+      "url": "https://github.com/llowkeyll?tab=repositories",
+      "description": "Coming soon. Browse my public repositories on GitHub.",
+      "language": "GitHub",
+      "tags": ["All repos"]
+    },
+    {
+      "name": "Project 03",
+      "url": "https://github.com/llowkeyll?tab=repositories",
+      "description": "Coming soon. Browse my public repositories on GitHub.",
+      "language": "GitHub",
+      "tags": ["All repos"]
+    },
+    {
+      "name": "Project 04",
+      "url": "https://github.com/llowkeyll?tab=repositories",
+      "description": "Coming soon. Browse my public repositories on GitHub.",
+      "language": "GitHub",
+      "tags": ["All repos"]
+    }
+  ],
+  "links": {
+    "Instagram": "https://instagram.com/llowkeylll",
+    "GitHub": "https://github.com/llowkeyll",
+    "LinkedIn": "https://www.linkedin.com/in/georgeneacsu/",
+    "Email": "mailto:george@llowkeyll.dev"
+  }
+}
