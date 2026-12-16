@@ -37,11 +37,11 @@
   ],
   "projects": [
     {
-      "name": "llowkeyll",
-      "url": "https://github.com/llowkeyll/llowkeyll",
-      "description": "Turn GitHub activity into animated pixel cards with light and dark themes.",
-      "language": "JavaScript",
-      "tags": ["Node.js", "SVG", "Actions"]
+      "name": "Facet UI",
+      "url": "https://github.com/llowkeyll/facet-ui",
+      "description": "Open sourced directory for all your typescript component needs",
+      "language": "Typescript",
+      "tags": ["Typescript", "Open Source"]
     },
     {
       "name": "Project 02",
