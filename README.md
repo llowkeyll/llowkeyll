@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Contributions 395 21 Dec – 23 Dec, Current streak 1 22 Dec, Longest streak 3 16 Dec – 18 Dec" src="profile/cards/streak-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Contributions 395 21 Dec – 24 Dec, Current streak 0 —, Longest streak 3 16 Dec – 18 Dec" src="profile/cards/streak-light.svg"></picture>
 </p>
 
 <p align="center">
