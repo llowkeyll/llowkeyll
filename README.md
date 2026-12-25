@@ -11,11 +11,11 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img width="49%" alt="Commits 388, PRs 5, Issues 1, Stars 2, Repos 2" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img width="49%" alt="Languages · TypeScript 90%, JavaScript 9%, CSS 1%, HTML 0%" src="profile/cards/languages-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img width="49%" alt="Commits 388, PRs 5, Issues 2, Stars 2, Repos 2" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img width="49%" alt="Languages · TypeScript 90%, JavaScript 9%, CSS 1%, HTML 0%" src="profile/cards/languages-light.svg"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Contributions 395 21 Dec – 24 Dec, Current streak 0 —, Longest streak 3 16 Dec – 18 Dec" src="profile/cards/streak-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Contributions 396 21 Dec – 25 Dec, Current streak 1 24 Dec, Longest streak 3 16 Dec – 18 Dec" src="profile/cards/streak-light.svg"></picture>
 </p>
 
 <p align="center">
