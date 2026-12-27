@@ -44,11 +44,11 @@
       "tags": ["Typescript", "Open Source"]
     },
     {
-      "name": "Project 02",
-      "url": "https://github.com/llowkeyll?tab=repositories",
-      "description": "Coming soon. Browse my public repositories on GitHub.",
-      "language": "GitHub",
-      "tags": ["All repos"]
+      "name": "Harbour Bot",
+      "url": "https://llowkeyll.github.io/harbour/",
+      "description": "Built to protect and power communities.",
+      "language": "Typescript",
+      "tags": ["Typescript"]
     },
     {
       "name": "Project 03",
