@@ -11,11 +11,11 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img width="49%" alt="Commits 390, PRs 5, Issues 2, Stars 2, Repos 2" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img width="49%" alt="Languages · TypeScript 90%, JavaScript 9%, CSS 1%, HTML 0%" src="profile/cards/languages-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img width="49%" alt="Commits 391, PRs 5, Issues 2, Stars 2, Repos 2" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img width="49%" alt="Languages · TypeScript 90%, JavaScript 9%, CSS 1%, HTML 0%" src="profile/cards/languages-light.svg"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Contributions 398 28 Dec – 27 Dec, Current streak 2 26 Dec – 27 Dec, Longest streak 3 16 Dec – 18 Dec" src="profile/cards/streak-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Contributions 399 28 Dec – 27 Dec, Current streak 2 26 Dec – 27 Dec, Longest streak 3 16 Dec – 18 Dec" src="profile/cards/streak-light.svg"></picture>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/llowkeyll/facet-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img width="49%" alt="Facet UI · Open sourced directory for all your typescript component needs · Typescript · Typescript · Open Source" src="profile/cards/project-1-light.svg"></picture></a> <a href="https://llowkeyll.github.io/harbour/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img width="49%" alt="Harbour Bot · Built to protect and power communities. · Typescript · Typescript" src="profile/cards/project-2-light.svg"></picture></a>
+<a href="https://github.com/llowkeyll/facet-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img width="49%" alt="Facet UI · Open sourced directory for all your typescript component needs · Typescript · Typescript · Open Source" src="profile/cards/project-1-light.svg"></picture></a> <a href="https://harbourbot.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img width="49%" alt="Harbour Bot · Built to protect and power communities. · Typescript · Typescript" src="profile/cards/project-2-light.svg"></picture></a>
 </p>
 
 <p align="center">
